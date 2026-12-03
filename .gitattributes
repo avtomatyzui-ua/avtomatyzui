@@ -1,0 +1,3 @@
+*.ini binary
+*.set text eol=crlf
+*.mq5 text eol=crlf
