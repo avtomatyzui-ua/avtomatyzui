@@ -1,0 +1,4 @@
+time,type,entry,volume,price,commission,swap,profit,balance,comment
+2021.01.01 00:00:00,balance,,0.0,0.0,0.0,0.0,1000.0,1000.0,
+2021.01.04 01:00:00,buy,in,0.01,1903.38,-0.04,0.0,0.0,999.96,Buy and Hold
+2025.12.30 23:59:59,sell,out,0.01,4339.14,-0.04,-1259.09,2435.76,2176.59,end of test
