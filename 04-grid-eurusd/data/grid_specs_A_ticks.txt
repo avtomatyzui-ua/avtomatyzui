@@ -1,0 +1,18 @@
+symbol=EURUSD
+digits=5 point=0.000010 pip=0.000100
+margin_mode=ACCOUNT_MARGIN_MODE_RETAIL_HEDGING
+leverage=100
+so_mode=ACCOUNT_STOPOUT_MODE_PERCENT
+so_call=10.00
+so_so=0.00
+contract_size=100000.00
+volume_min=0.01 volume_step=0.01 volume_max=500.00
+swap_mode=SYMBOL_SWAP_MODE_POINTS
+swap_long=-8.9000 swap_short=1.9000 swap_3days=WEDNESDAY
+spread_float=1
+price_at_start=1.22174
+margin_0.01=12.22
+margin_0.10=122.17
+lots=0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01
+lots_sum=0.10
+margin_full_basket=122.17

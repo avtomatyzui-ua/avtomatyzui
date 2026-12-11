@@ -1,0 +1,127 @@
+{
+ "A": {
+  "deals": 225,
+  "final_balance": -39.08,
+  "net": -1039.08,
+  "swap": -291.87,
+  "commission": -8.96,
+  "net_without_swap": -747.21,
+  "peak_balance": 1265.8,
+  "stopout_deals": 10,
+  "stopout_time": "2022.03.04 03:00:00",
+  "baskets": 39,
+  "baskets_plus": 38,
+  "tp_baskets_with_loss": [],
+  "max_orders": 10,
+  "worst_basket": {
+   "id": "39",
+   "dir": "buy",
+   "open_time": "2021.06.09 17:00",
+   "close_time": "2022.03.04 03:00",
+   "orders": "10",
+   "total_lot": "0.10",
+   "max_dist_pips": "1205.8",
+   "worst_float_usd": "-1303.71",
+   "worst_float_pct": "-103.25",
+   "worst_time": "2022.03.04 02:44",
+   "swap": "-238.32",
+   "commission": "-0.80",
+   "net": "-1302.21",
+   "reason": "TestEnd"
+  },
+  "longest_tp_basket_days": [
+   33.9,
+   "4"
+  ],
+  "over_1000_pips": [
+   "39"
+  ]
+ },
+ "B": {
+  "deals": 285,
+  "final_balance": -25.89,
+  "net": -1025.89,
+  "swap": -243.1,
+  "commission": -27.88,
+  "net_without_swap": -782.79,
+  "peak_balance": 1956.98,
+  "stopout_deals": 9,
+  "stopout_time": "2021.07.19 12:00:00",
+  "baskets": 53,
+  "baskets_plus": 52,
+  "tp_baskets_with_loss": [],
+  "max_orders": 9,
+  "worst_basket": {
+   "id": "53",
+   "dir": "buy",
+   "open_time": "2021.06.09 17:00",
+   "close_time": "2021.07.19 12:00",
+   "orders": "9",
+   "total_lot": "0.72",
+   "max_dist_pips": "450.9",
+   "worst_float_usd": "-2033.91",
+   "worst_float_pct": "-104.07",
+   "worst_time": "2021.07.19 11:51",
+   "swap": "-209.22",
+   "commission": "-5.12",
+   "net": "-1982.87",
+   "reason": "TestEnd"
+  },
+  "longest_tp_basket_days": [
+   16.0,
+   "36"
+  ],
+  "over_1000_pips": []
+ },
+ "C": {
+  "deals": 6117,
+  "final_balance": 361.22,
+  "net": -638.78,
+  "swap": -56.84,
+  "commission": -244.64,
+  "net_without_swap": -581.94,
+  "peak_balance": 1001.78,
+  "stopout_deals": 0,
+  "stopout_time": null
+ },
+ "A_ticks": {
+  "deals": 387,
+  "final_balance": -7.99,
+  "net": -1007.99,
+  "swap": -302.35,
+  "commission": -15.44,
+  "net_without_swap": -705.64,
+  "peak_balance": 1433.79,
+  "stopout_deals": 10,
+  "stopout_time": "2022.07.08 11:00:00",
+  "baskets": 73,
+  "baskets_plus": 71,
+  "tp_baskets_with_loss": [
+   "72"
+  ],
+  "max_orders": 10,
+  "worst_basket": {
+   "id": "73",
+   "dir": "buy",
+   "open_time": "2022.02.10 19:00",
+   "close_time": "2022.07.08 11:00",
+   "orders": "10",
+   "total_lot": "0.10",
+   "max_dist_pips": "1418.4",
+   "worst_float_usd": "-1409.27",
+   "worst_float_pct": "-103.25",
+   "worst_time": "2022.07.08 10:44",
+   "swap": "-128.97",
+   "commission": "-0.80",
+   "net": "-1373.27",
+   "reason": "TestEnd"
+  },
+  "longest_tp_basket_days": [
+   94.0,
+   "72"
+  ],
+  "over_1000_pips": [
+   "73"
+  ]
+ }
+}
